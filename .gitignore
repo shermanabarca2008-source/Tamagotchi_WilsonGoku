@@ -1,0 +1,15 @@
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.venv/
+
+# Firmware y respaldos
+firmware/
+*.bin
+*.bak
+
+# Datos de la mascota
+wilson.json
+
+# Archivos temporales
+*.swp
